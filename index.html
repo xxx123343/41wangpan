@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#15776d">
+  <title>云屿 · 让文件安心靠岸</title>
+  <style>
+@charset "UTF-8";
+:root{--ink:#243b3b;--muted:#84918f;--green:#14776c;--green-dark:#105b54;--line:#e8eeeb;--paper:#fff;--bg:#f7f9f7;--mint:#e7f2e9;--danger:#be5045;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);font-synthesis:none}*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{opacity:.55;cursor:wait}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #80bcb0;outline-offset:3px}button{border:0}a{color:inherit;text-decoration:none}[hidden]{display:none!important}.app-shell{display:flex;max-width:1720px;min-height:100vh;margin:auto}.sidebar{width:244px;flex-shrink:0;padding:39px 27px 25px;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;font-size:27px;font-weight:750;letter-spacing:3px}.brand small{display:block;font-size:9px;letter-spacing:2px;margin-top:3px;color:#8b9b94;font-weight:500}.brand-mark{display:grid;place-items:center;background:var(--green);width:47px;height:47px;border-radius:16px;color:white;font-size:30px;letter-spacing:0}.sidebar-middle{flex:1;padding-top:64px}.eyebrow{font-size:10px;letter-spacing:2px;color:#7c998e;font-weight:650}.nav-item{display:flex;align-items:center;gap:12px;border-radius:11px;background:#edf5ef;color:var(--green);padding:15px 17px;margin-top:19px;font-size:14px;font-weight:650}.nav-item>span:first-child{font-size:21px}.nav-dot{margin-left:auto;width:6px;height:6px;border-radius:50%;background:var(--green)}.sidebar-note{padding:43px 14px}.note-icon{font-size:34px;color:#afc2ad}.sidebar-note h3{font-size:14px;font-weight:600;margin:15px 0 10px}.sidebar-note p{font-size:12px;color:#91a098;line-height:1.9;margin:0}.storage-card{background:#f8faf7;border:1px solid var(--line);border-radius:13px;padding:17px 14px}.storage-heading{display:flex;justify-content:space-between;font-size:12px}.storage-heading>span:last-child{color:var(--green);font-weight:600}.meter{height:6px;background:#e3eae3;overflow:hidden;border-radius:20px}.meter>div{height:100%;width:0;background:var(--green);border-radius:inherit;transition:width .25s ease}.storage-card .meter{margin:14px 0 10px}.storage-card p{font-size:10px;color:var(--muted);line-height:1.7;margin:0}.storage-badge{display:block;margin-top:16px;padding-top:12px;border-top:1px dashed #dce6da;font-size:10px;color:#829580}.sidebar-footer{font-size:10px;color:#a6afa8;text-align:center;margin-top:21px;letter-spacing:.5px}main{flex:1;min-width:0;padding:0 52px}.topbar{height:97px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);gap:15px}.topbar-label{font-size:12px;color:#82918a}.topbar-label span{margin:0 12px;color:#bac4bd}.account{display:flex;align-items:center;gap:10px;min-width:0;font-size:12px}.account #username{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.avatar{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#dcece0;color:var(--green);font-weight:700}.text-button{background:none;color:var(--green);padding:7px;font-size:12px}.guest-label{font-size:11px;color:#8c9a91}.hero{min-height:310px;display:flex;align-items:center;justify-content:space-between;padding:33px 0 30px;position:relative;gap:20px}.hero h1{font-size:39px;font-weight:650;letter-spacing:-1px;line-height:1.35;margin:15px 0}.hero h1>span{color:var(--green)}.hero-description{font-size:13px;line-height:1.9;color:#83918a;margin:0}.hero-tags{display:flex;gap:22px;font-size:10px;color:#748d7f;margin-top:22px}.mobile-break{display:none}.island-art{width:310px;height:235px;position:relative;flex-shrink:0;isolation:isolate}.art-orbit{position:absolute;border:1px solid #dce8db;border-radius:50%;transform:rotate(-18deg);z-index:-1}.orbit-one{width:285px;height:135px;left:4px;top:77px}.orbit-two{width:205px;height:205px;left:42px;top:6px;border-style:dashed;opacity:.6}.island{position:absolute;width:177px;height:80px;background:linear-gradient(150deg,#91b995,#c3d6aa);border-radius:50% 50% 46% 46%;left:66px;top:107px;box-shadow:0 25px 35px -22px #99b69d}.island-top{position:absolute;inset:0 0 28px;border-radius:50%;background:#dbe9be;box-shadow:inset 0 -5px 0 #c4d6a5}.tree{position:absolute;left:39px;top:-59px;width:36px;height:85px}.tree b{position:absolute;width:5px;height:50px;bottom:0;left:15px;background:#7c9a70;transform:rotate(-5deg)}.tree i{position:absolute;top:0;width:39px;height:65px;border-radius:50% 50% 40% 40%;background:linear-gradient(100deg,#75a486,#a7c8a5);z-index:1;transform:rotate(-8deg)}.tiny-house{position:absolute;top:-11px;left:100px;background:#fff9e9;width:35px;height:31px;transform:skewY(-8deg)}.tiny-house:before{content:"";position:absolute;border-left:23px solid transparent;border-right:23px solid transparent;border-bottom:22px solid #7caa93;top:-20px;left:-6px}.tiny-house span{position:absolute;background:#c6d8b9;width:9px;height:15px;left:13px;bottom:0}.cloud{position:absolute;background:#fff;border-radius:40px;box-shadow:0 6px 15px #dbe6d74d}.cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}.cloud-one{width:67px;height:22px;top:52px;left:194px}.cloud-one:before{width:35px;height:35px;left:12px;top:-20px}.cloud-one:after{width:25px;height:25px;left:36px;top:-10px}.cloud-two{width:44px;height:14px;top:88px;left:18px}.cloud-two:before{width:24px;height:24px;left:9px;top:-14px}.floating-file{position:absolute;top:113px;right:14px;background:#fffcf0;color:#9fb792;border:1px solid #e4e9d6;border-radius:6px;width:39px;height:48px;transform:rotate(13deg);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:21px;box-shadow:0 9px 20px #bdcfb24d}.floating-file span{height:2px;width:17px;background:#d4dec6;margin-top:3px}.art-spark{position:absolute;color:#a6bda5}.spark-one{left:41px;top:39px;font-size:26px}.spark-two{right:25px;top:88px}.art-caption{position:absolute;bottom:0;left:68px;letter-spacing:2px;font-size:8px;color:#9cafa0}.auth-section{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 360px;gap:40px;padding:40px 0 45px}.section-kicker{color:#9aab9c;font-size:9px;letter-spacing:2px}.auth-intro h2{font-size:25px;font-weight:600;margin:16px 0}.auth-intro>p{font-size:13px;color:var(--muted);line-height:1.8}.auth-feature{display:flex;align-items:center;gap:13px;margin-top:37px}.auth-feature>span{width:35px;height:35px;background:#eaf1e7;border-radius:11px;display:grid;place-items:center;color:var(--green)}.auth-feature strong{font-size:12px;font-weight:550}.auth-feature p{color:var(--muted);font-size:11px;margin:6px 0}.auth-card{background:white;border:1px solid #e4ebe4;border-radius:18px;padding:26px 28px;box-shadow:0 10px 35px #263d2910}.auth-tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:22px}.auth-tabs button{padding:0 0 13px;background:none;font-size:15px;color:#99a29a;position:relative}.auth-tabs button[aria-selected=true]{color:var(--ink);font-weight:650}.auth-tabs button[aria-selected=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;background:var(--green);height:3px;border-radius:2px}.auth-card label{display:block;font-size:12px;margin:16px 0 8px}.auth-card input{width:100%;height:43px;background:#fbfcfa;border:1px solid #e4eae3;border-radius:8px;padding:0 13px;color:var(--ink);font-size:13px}.auth-card input::placeholder{color:#b1bab1}.primary-button{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:white;border-radius:9px;padding:13px 21px;font-size:12px;font-weight:550;transition:background .2s,transform .2s}.primary-button:hover{background:var(--green-dark)}.primary-button:active{transform:translateY(1px)}.auth-card .primary-button{width:100%;margin-top:24px;justify-content:space-between}.auth-footnote{text-align:center;font-size:10px;color:#9aa69b;margin:15px 0 0}.inline-error{font-size:12px;color:var(--danger);line-height:1.6;margin:13px 0 0}.drop-zone{position:relative;display:flex;align-items:center;gap:19px;border:1px dashed #b9cdbb;background:#f0f5ed;border-radius:14px;padding:24px 26px 37px;transition:background .2s,border-color .2s}.drop-zone.drag-over{background:#dceee2;border-color:var(--green)}.upload-symbol{width:49px;height:49px;border-radius:14px;background:#e0ecdc;display:grid;place-items:center;font-size:31px;color:#668f6e;flex-shrink:0}.drop-copy{flex:1}.drop-copy h2{font-size:15px;font-weight:600;margin:0 0 8px}.drop-copy p{font-size:11px;color:#8a9a88;margin:0}.drop-hint{position:absolute;bottom:13px;left:94px;font-size:9px;color:#9eaa98}.upload-panel{border:1px solid var(--line);background:white;border-radius:12px;padding:17px 20px;margin-top:16px}.upload-panel-heading{display:flex;justify-content:space-between;font-size:12px}.upload-panel-heading>span{color:var(--green)}.upload-panel>p{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.upload-panel .upload-detail{margin-bottom:0}.files-section{margin-top:32px}.files-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:23px}.files-toolbar h2{font-size:18px;margin:0;font-weight:650;display:flex;align-items:center;gap:10px}.files-toolbar h2 span{font-size:10px;background:#e9efe7;color:#829579;padding:3px 7px;border-radius:5px;font-weight:500}.files-toolbar p{font-size:10px;color:#99a398;margin:8px 0 0}.file-tools{display:flex;align-items:center;gap:9px}.search-box{display:flex;align-items:center;border:1px solid #e3e9e1;background:white;border-radius:8px;padding:0 11px;gap:9px;height:36px}.search-box>span{font-size:24px;color:#9aa799}.search-box input{border:0;outline:none;min-width:0;width:155px;background:transparent;font-size:11px;color:var(--ink)}.search-box input::placeholder{color:#a5afa1}.icon-button{display:grid;place-items:center;background:white;border:1px solid #e3e9e1;border-radius:8px;width:36px;height:36px;color:#7e917b;font-size:20px}.file-table-heading,.file-row{display:grid;grid-template-columns:minmax(0,1fr) 90px 120px 92px;gap:15px;align-items:center}.file-table-heading{padding:12px 17px;background:#edf1eb;border-radius:8px;color:#98a391;font-size:10px}.file-row{padding:17px;border-bottom:1px solid var(--line);font-size:11px;transition:background .2s}.file-row:hover{background:#f1f5ef}.file-name-cell{display:flex;align-items:center;gap:12px;min-width:0}.file-icon{display:grid;place-items:center;flex-shrink:0;width:35px;height:40px;border-radius:7px;background:#e7eee3;color:#89a177;font-size:11px;font-weight:650}.file-icon.image{background:#e5eee8;color:#669d82}.file-icon.document{background:#e7edf5;color:#7d96b1}.file-icon.archive{background:#f1eadf;color:#b29b71}.file-name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:#415143;font-size:12px}.file-size,.file-date{color:#96a08f;font-size:10px}.file-actions{display:flex;gap:9px;justify-content:flex-end}.file-action{font-size:11px;background:none;padding:7px 3px;color:#739470;white-space:nowrap}.file-action.delete{color:#ae9890}.file-action:hover{text-decoration:underline}.mobile-meta{display:none}.empty-state{text-align:center;padding:45px 10px 54px}.empty-icon{font-size:49px;color:#b2c4a7;line-height:1}.empty-state h3{font-size:13px;font-weight:550;margin-top:19px}.empty-state p{font-size:11px;color:#9ba795;line-height:1.8}.loading-state,.list-error{text-align:center;font-size:12px;padding:40px 10px;color:#8c9e86}.list-error p{color:var(--danger)}.main-footer{border-top:1px solid var(--line);padding:23px 0 25px;display:flex;justify-content:space-between;gap:12px;color:#a6afa1;font-size:9px;margin-top:28px}.main-footer>span:last-child{font-size:8px;letter-spacing:1px}.toast-area{position:fixed;bottom:27px;left:50%;transform:translateX(-50%);z-index:20;display:flex;flex-direction:column;gap:10px;width:max-content;max-width:calc(100vw - 32px);pointer-events:none}.toast{padding:13px 19px;color:white;background:#294b41;border-radius:10px;font-size:12px;box-shadow:0 8px 30px #17352a26;line-height:1.6;overflow-wrap:anywhere;animation:toast-in .2s ease}.toast.error{background:#a54f45}@keyframes toast-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}dialog{border:1px solid var(--line);border-radius:19px;padding:28px;width:390px;max-width:calc(100vw - 32px);color:var(--ink);box-shadow:0 20px 80px #193c3433}dialog::backdrop{background:#1d393459;backdrop-filter:blur(4px)}.dialog-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#f7e9e3;color:#ba7464;font-size:25px}dialog h2{font-size:18px;font-weight:650;margin:20px 0 13px}dialog p{font-size:13px;line-height:1.7;overflow-wrap:anywhere}.dialog-note{color:var(--muted);font-size:11px!important}.dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:24px}.secondary-button,.danger-button{padding:11px 17px;border-radius:8px;font-size:12px}.secondary-button{background:#edf1e9;color:#6c8064}.danger-button{background:#b85b4f;color:white}@media(min-width:1450px){main{padding-left:72px;padding-right:72px}.hero{min-height:350px}.hero h1{font-size:45px}.island-art{margin-right:50px}.auth-section{grid-template-columns:1fr 400px}}@media(max-width:1100px){.sidebar{width:205px;padding:32px 20px}main{padding:0 32px}.island-art{transform:scale(.85);transform-origin:right center;width:260px}.hero h1{font-size:32px}.auth-section{grid-template-columns:1fr 320px;gap:20px}.auth-card{padding:23px}.file-table-heading,.file-row{grid-template-columns:minmax(0,1fr) 70px 90px 82px;gap:10px}.drop-zone{padding-left:20px;padding-right:20px;gap:13px}.drop-copy h2{font-size:13px}.drop-hint{left:83px}}@media(max-width:850px){.sidebar{width:175px;padding:30px 16px}.brand{font-size:24px;gap:8px}.brand-mark{width:40px;height:40px}.sidebar-note{padding:36px 7px}.sidebar-note h3{font-size:12px}.sidebar-note p{font-size:11px}.storage-card{padding:13px 10px}main{padding:0 25px}.hero{min-height:285px}.hero h1{font-size:30px}.hero-description{font-size:12px}.hero .eyebrow{font-size:8px;letter-spacing:1px}.island-art{width:170px;transform:scale(.7)}.auth-section{grid-template-columns:1fr;gap:24px}.auth-intro h2{margin:9px 0}.auth-feature{display:none}.auth-card{max-width:440px;width:100%;justify-self:center}.file-date,.file-table-heading>span:nth-child(3){display:none}.file-table-heading,.file-row{grid-template-columns:minmax(0,1fr) 65px 80px}.files-toolbar{align-items:flex-start;flex-direction:column}.file-tools{width:100%}.search-box{flex:1}.search-box input{width:100%}.drop-zone{flex-wrap:wrap;gap:15px;padding:20px}.drop-copy{flex-basis:60%}.drop-zone .primary-button{width:100%}.drop-hint{display:none}}@media(max-width:600px){.app-shell{display:block}.sidebar{width:auto;display:block;padding:20px 22px;border-right:0;border-bottom:1px solid var(--line);background:var(--bg)}.brand{width:max-content;font-size:24px;gap:10px}.brand-mark{width:39px;height:39px;border-radius:13px;font-size:27px}.brand small{font-size:8px}.sidebar-middle,.sidebar-footer{display:none}.storage-card{display:none}.sidebar.has-user{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}.sidebar.has-user .storage-card{display:block;width:100%;padding:0;background:none;border:0;border-radius:0}.storage-card .storage-heading{font-size:10px}.storage-card .meter{margin:9px 0 7px;height:5px}.storage-card p{font-size:9px}.storage-badge{display:none}main{padding:0 22px}.topbar{height:62px}.topbar-label{font-size:10px}.topbar-label span{margin:0 7px}.guest-label{font-size:9px}.account{gap:6px;font-size:11px}.account #username{max-width:80px}.avatar{width:26px;height:26px;font-size:11px}.account .text-button{padding-right:0;font-size:10px}.hero{min-height:278px;padding:28px 0;gap:0;overflow:hidden}.hero>div:first-child{z-index:2}.hero h1{font-size:32px;line-height:1.4;margin:14px 0 12px;letter-spacing:-.6px}.hero .eyebrow{font-size:7px;letter-spacing:1.2px;white-space:nowrap}.hero-description{font-size:11px;line-height:1.9}.mobile-break{display:initial}.hero-tags{gap:14px;font-size:9px;margin-top:16px}.island-art{position:absolute;right:-10px;top:24px;transform:scale(.63);width:310px;transform-origin:right center;z-index:0;opacity:.85}.hero h1{max-width:220px}.hero-description{max-width:220px}.auth-section{padding:25px 0 12px;gap:23px}.auth-intro h2{font-size:22px;margin:12px 0}.auth-intro>p{font-size:11px;margin:0}.section-kicker{font-size:8px}.auth-card{padding:23px;border-radius:14px}.auth-tabs{margin-bottom:20px}.auth-tabs button{font-size:14px}.auth-card input{height:46px}.auth-card .primary-button{padding:15px 17px}.drop-zone{border-radius:12px;padding:19px 16px;gap:13px}.upload-symbol{width:42px;height:42px;border-radius:12px;font-size:28px}.drop-copy h2{font-size:13px}.drop-copy p{font-size:10px;line-height:1.5}.drop-zone .primary-button{padding:13px;font-size:12px}.files-section{margin-top:29px}.files-toolbar h2{font-size:17px}.files-toolbar p{font-size:10px}.files-toolbar{gap:17px;margin-bottom:16px}.search-box{height:39px}.search-box input{font-size:12px}.icon-button{width:39px;height:39px}.file-table-heading{padding:11px 10px;grid-template-columns:1fr 85px}.file-table-heading>span:nth-child(2){display:none}.file-table-heading>span:last-child{text-align:right}.file-row{padding:16px 5px;grid-template-columns:minmax(0,1fr) 85px;gap:10px}.file-size{display:none}.file-name-cell{gap:10px}.file-name{font-size:12px;display:block}.file-icon{width:33px;height:39px;font-size:10px}.file-name-wrap{min-width:0}.mobile-meta{display:block;color:#a0ab99;font-size:9px;margin-top:6px}.file-actions{gap:11px}.file-action{font-size:11px}.main-footer{margin-top:22px;padding:23px 0;line-height:1.7;font-size:9px}.main-footer>span:last-child{font-size:7px;letter-spacing:.5px}.empty-state{padding:36px 0}.empty-state h3{font-size:12px}.empty-state p{font-size:10px}.toast-area{bottom:calc(20px + env(safe-area-inset-bottom))}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.pages-settings{margin:0 0 24px;padding:20px;border:1px solid #bfd7ce;border-radius:14px;background:#eff7f2}.pages-settings p{font-size:13px;line-height:1.7}.pages-settings form{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.pages-settings input{padding:12px;border:1px solid #c5d8d0;border-radius:8px;flex:1;min-width:180px}.pages-settings label{font-size:13px}
+</style>
+  
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="./" aria-label="云屿首页"><span class="brand-mark" aria-hidden="true">☁</span><span>云屿<small>YUNYU DRIVE</small></span></a>
+      <div class="sidebar-middle"><p class="eyebrow">你的数字小岛</p><div class="nav-item"><span aria-hidden="true">▦</span> 全部文件 <span class="nav-dot"></span></div><div class="sidebar-note"><span class="note-icon">✧</span><h3>重要的，都有归处。</h3><p>收藏灵感、保存日常，<br>给每一份文件一个安心的家。</p></div></div>
+      <section class="storage-card" aria-label="存储空间"><div class="storage-heading"><span>云端空间</span><span id="storagePercent">0%</span></div><div class="meter"><div id="storageBar"></div></div><p id="storageText">每个账号拥有 10 GB 空间</p><span class="storage-badge">轻装出发，自在存储</span></section>
+      <p class="sidebar-footer">云屿 · 留住每一份美好</p>
+    </aside>
+    <main>
+      <header class="topbar"><span class="topbar-label">个人云空间 <span>/</span> 我的文件</span><div id="account" class="account" hidden><span class="avatar" id="avatar">云</span><span id="username"></span><button id="logoutButton" class="text-button" type="button">退出</button></div><span id="guestLabel" class="guest-label">一方云端，自在相伴</span></header>
+      <section class="hero"><div><p class="eyebrow">A LITTLE SPACE, FOR EVERYTHING.</p><h1>让文件，<br class="mobile-break">安心靠岸<span>。</span></h1><p class="hero-description">从一张照片到一个新想法，<br class="mobile-break">把你的珍贵日常，轻轻放进云屿。</p><div class="hero-tags"><span>✦ 10 GB 免费空间</span><span>✦ 随时存取</span></div></div><div class="island-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><span class="art-spark spark-one">✧</span><span class="art-spark spark-two">+</span><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="island"><div class="island-top"></div><div class="tree"><i></i><b></b></div><div class="tiny-house"><span></span></div></div><div class="floating-file">▤<span></span><span></span></div><div class="art-caption">YOUR FILES. YOUR ISLAND.</div></div></section>
+
+<section class="pages-settings" aria-label="后端连接设置">
+ <strong>GitHub Pages · 网盘服务连接</strong>
+ <p>页面由 GitHub Pages 托管，账号和文件保存在你配置的后端服务器。每账号 10GB 配额由后端执行。</p>
+ <form id="connectionForm"><label for="backendInput">后端 HTTPS 地址</label><input id="backendInput" type="url" placeholder="https://drive.example.com" required><button class="primary-button" type="submit">保存并连接</button></form>
+ <p id="connectionStatus" role="status">尚未连接后端，配置后可注册、上传和下载。</p>
+</section>
+      <section id="authSection" class="auth-section" hidden><div class="auth-intro"><span class="section-kicker">WELCOME ABOARD</span><h2>登上你的小岛</h2><p>登录后，即可开始收纳你的数字生活。</p><div class="auth-feature"><span>↗</span><div><strong>从这里出发，随处抵达</strong><p>上传、下载、整理，简单刚刚好。</p></div></div></div><form id="authForm" class="auth-card"><div class="auth-tabs" role="tablist" aria-label="账号操作"><button id="loginTab" type="button" role="tab" aria-selected="true">登录</button><button id="registerTab" type="button" role="tab" aria-selected="false">注册账号</button></div><label for="usernameInput">用户名</label><input id="usernameInput" name="username" autocomplete="username" placeholder="输入你的用户名" required maxlength="64"><label for="passwordInput">密码</label><input id="passwordInput" name="password" type="password" autocomplete="current-password" placeholder="至少 10 位密码" minlength="10" required><p id="authError" class="inline-error" role="alert" hidden></p><button id="authSubmit" class="primary-button" type="submit">登录云屿 <span>↗</span></button><p class="auth-footnote" id="authFootnote">欢迎回来，你的文件正在等你。</p></form></section>
+      <section id="driveSection" hidden><div id="dropZone" class="drop-zone"><div class="upload-symbol" aria-hidden="true">↥</div><div class="drop-copy"><h2>把文件放进你的小岛</h2><p>拖拽文件到这里，或选择文件上传</p></div><button id="chooseFiles" class="primary-button" type="button"><span>＋</span> 上传文件</button><input id="fileInput" type="file" multiple hidden><span class="drop-hint">支持多个文件，依次安心上传</span></div><section id="uploadPanel" class="upload-panel" aria-label="上传进度" hidden><div class="upload-panel-heading"><strong id="uploadTitle">正在上传</strong><span id="uploadPercent">0%</span></div><p id="uploadName"></p><div class="meter"><div id="uploadBar"></div></div><p id="uploadDetail" class="upload-detail"></p></section><section class="files-section"><div class="files-toolbar"><div><h2>全部文件 <span id="fileCount">0</span></h2><p>生活的点滴，在这里好好珍藏。</p></div><div class="file-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="搜索文件名称" aria-label="搜索文件名称"></label><button id="refreshButton" class="icon-button" type="button" title="刷新文件列表" aria-label="刷新文件列表">↻</button></div></div><div class="file-table-heading"><span>文件名称</span><span>文件大小</span><span>上传时间</span><span>操作</span></div><div id="fileList" class="file-list"></div><div id="emptyState" class="empty-state" hidden><div class="empty-icon">▱</div><h3 id="emptyTitle">小岛已就绪，等你放下第一份珍藏</h3><p id="emptyDescription">点击上方「上传文件」，开启你的云端收纳。</p></div><div id="loadingState" class="loading-state" role="status">正在寻找你的文件…</div><div id="listError" class="list-error" role="alert" hidden><p id="listErrorText"></p><button id="retryButton" class="text-button" type="button">重新加载</button></div></section></section>
+      <footer class="main-footer"><span>留一点空间，给更多可能。</span><span>MADE FOR YOUR EVERYDAY ✧</span></footer>
+    </main>
+  </div>
+  <div id="toastArea" class="toast-area" aria-live="polite"></div>
+  <dialog id="deleteDialog"><form method="dialog"><div class="dialog-icon">⌫</div><h2>让这份文件离开小岛？</h2><p id="deleteDescription"></p><p class="dialog-note">删除后无法恢复，请确认已保存所需文件。</p><div class="dialog-actions"><button value="cancel" class="secondary-button">再想想</button><button id="confirmDelete" value="confirm" class="danger-button">确认删除</button></div></form></dialog>
+<script>
+'use strict';
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const state = { user: null, csrf: '', files: [], mode: 'login', loading: false, uploading: false, queue: [], pendingDelete: null, listVersion: 0 };
+  const DEFAULT_QUOTA = 10000000000;
+
+  // 可在发布前填入后端地址；留空则由访客在页面中配置。
+  const DEFAULT_API_BASE = '';
+  let apiBase = DEFAULT_API_BASE;
+  try { apiBase = localStorage.getItem('yunyu-api-base') || DEFAULT_API_BASE; } catch {}
+  let accessToken = ''; // 仅存于内存，刷新页面后需要重新登录。
+  const apiURL = (path) => apiBase + path;
+  $('backendInput').value = apiBase;
+  $('connectionForm').addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (state.uploading) { toast('请等待当前上传完成后切换服务。', true); return; }
+    try {
+      const url = new URL($('backendInput').value.trim());
+      if (url.username || url.password || url.search || url.hash || url.pathname !== '/') throw Error('请输入后端的根地址，例如 https://drive.example.com');
+      if (url.protocol !== 'https:' && !(url.protocol === 'http:' && ['localhost', '127.0.0.1', '[::1]'].includes(url.hostname) && location.protocol !== 'https:')) throw Error('在线页面必须连接 HTTPS 后端。');
+      apiBase = url.origin;
+      try { localStorage.setItem('yunyu-api-base', apiBase); } catch {}
+      setSession(null);
+      $('connectionStatus').textContent = '已设置后端：' + apiBase + '，请登录或注册。';
+    } catch (error) { toast(error.message, true); }
+  });
+
+  const sizeText = (bytes) => {
+    const value = Number(bytes) || 0;
+    if (value < 1000) return `${value} B`;
+    const units = ['KB', 'MB', 'GB', 'TB'];
+    const index = Math.min(Math.floor(Math.log(value) / Math.log(1000)) - 1, units.length - 1);
+    return `${(value / (1000 ** (index + 1))).toLocaleString('zh-CN', { maximumFractionDigits: index === 0 ? 0 : 2 })} ${units[index]}`;
+  };
+  function dateText(value) {
+    if (!value) return '日期未知';
+    const date = new Date(typeof value === 'number' && value < 100000000000 ? value * 1000 : value);
+    return Number.isNaN(date.getTime()) ? '日期未知' : date.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' });
+  }
+  function toast(message, error = false) {
+    const item = document.createElement('div');
+    item.className = `toast${error ? ' error' : ''}`;
+    item.textContent = message;
+    $('toastArea').append(item);
+    setTimeout(() => item.remove(), 5500);
+  }
+  async function api(path, options = {}) {
+    let response;
+    try {
+      if (!apiBase) throw new Error('请先在上方设置后端 HTTPS 地址。');
+      response = await fetch(apiURL(path), { ...options, credentials: 'omit', headers: { ...options.headers, ...(accessToken ? { Authorization: 'Bearer ' + accessToken } : {}) } });
+    }
+    catch (error) { throw new Error(apiBase ? '无法连接后端，请检查地址、HTTPS 和后端 FRONTEND_ORIGINS 跨域配置。' : error.message); }
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      if (response.status === 401 && state.user) {
+        setSession(null);
+        toast('登录已过期，请重新登录。', true);
+      }
+      const error = new Error(data.error || `请求未完成（${response.status}），请稍后重试。`);
+      error.status = response.status;
+      throw error;
+    }
+    return data;
+  }
+  function updateStorage(used = state.user?.used || 0, quota = state.user?.quota ?? DEFAULT_QUOTA) {
+    used = Math.max(0, Number(used) || 0);
+    quota = Math.max(0, Number(quota) || 0);
+    if (state.user) Object.assign(state.user, { used, quota });
+    const percent = quota > 0 ? Math.min(100, used / quota * 100) : 0;
+    $('storagePercent').textContent = `${percent < 1 && percent > 0 ? '< 1' : Math.round(percent)}%`;
+    $('storageBar').style.width = `${percent}%`;
+    $('storageText').textContent = state.user ? `已用 ${sizeText(used)} / 共 ${sizeText(quota)}` : '每个账号拥有 10 GB 空间';
+  }
+  function setSession(data) {
+    accessToken = data?.token || '';
+    state.user = data?.user || null;
+    state.csrf = data?.csrf || '';
+    $('authSection').hidden = !!state.user;
+    $('driveSection').hidden = !state.user;
+    $('account').hidden = !state.user;
+    $('guestLabel').hidden = !!state.user;
+    document.querySelector('.sidebar').classList.toggle('has-user', !!state.user);
+    if (state.user) {
+      $('username').textContent = state.user.username;
+      $('avatar').textContent = Array.from(String(state.user.username))[0] || '云';
+      $('passwordInput').value = '';
+    } else {
+      state.listVersion++;
+      state.files = [];
+      state.queue = [];
+      $('fileList').replaceChildren();
+      $('username').textContent = '';
+      $('searchInput').value = '';
+      $('uploadPanel').hidden = true;
+    }
+    updateStorage();
+  }
+  function setMode(mode) {
+    state.mode = mode;
+    const isLogin = mode === 'login';
+    $('loginTab').setAttribute('aria-selected', String(isLogin));
+    $('registerTab').setAttribute('aria-selected', String(!isLogin));
+    $('authSubmit').replaceChildren(document.createTextNode(isLogin ? '登录云屿' : '创建我的小岛'));
+    const arrow = document.createElement('span'); arrow.textContent = '↗'; $('authSubmit').append(arrow);
+    $('passwordInput').autocomplete = isLogin ? 'current-password' : 'new-password';
+    $('authFootnote').textContent = isLogin ? '欢迎回来，你的文件正在等你。' : '注册即享 10 GB 免费云空间。';
+    $('authError').hidden = true;
+  }
+  $('loginTab').addEventListener('click', () => setMode('login'));
+  $('registerTab').addEventListener('click', () => setMode('register'));
+  $('authForm').addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const username = $('usernameInput').value.trim();
+    if (!username) { $('usernameInput').focus(); return; }
+    $('authError').hidden = true;
+    for (const id of ['authSubmit', 'loginTab', 'registerTab']) $(id).disabled = true;
+    try {
+      const data = await api(`/api/${state.mode}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ username, password: $('passwordInput').value }) });
+      setSession(data);
+      toast(state.mode === 'login' ? '欢迎回来，小岛已为你准备好。' : '欢迎登岛，开始收藏你的美好吧。');
+      await loadFiles();
+    } catch (error) {
+      $('authError').textContent = error.message;
+      $('authError').hidden = false;
+    } finally {
+      for (const id of ['authSubmit', 'loginTab', 'registerTab']) $(id).disabled = false;
+    }
+  });
+  $('logoutButton').addEventListener('click', async () => {
+    $('logoutButton').disabled = true;
+    try { await api('/api/logout', { method: 'POST', headers: { 'X-CSRF-Token': state.csrf } }); setSession(null); toast('已退出，期待下次相见。'); }
+    catch (error) { toast(error.message, true); }
+    finally { $('logoutButton').disabled = false; }
+  });
+  function fileKind(name) {
+    const ext = name.includes('.') ? name.split('.').pop().toLowerCase() : '';
+    if (['jpg', 'jpeg', 'png', 'gif', 'webp', 'svg', 'heic', 'avif'].includes(ext)) return ['image', 'IMG'];
+    if (['zip', 'rar', '7z', 'tar', 'gz'].includes(ext)) return ['archive', 'ZIP'];
+    if (['pdf', 'doc', 'docx', 'txt', 'md', 'xls', 'xlsx', 'ppt', 'pptx'].includes(ext)) return ['document', ext.toUpperCase().slice(0, 4)];
+    return ['', ext ? ext.toUpperCase().slice(0, 4) : 'FILE'];
+  }
+  function renderFiles() {
+    const query = $('searchInput').value.trim().toLocaleLowerCase();
+    const files = state.files.filter((file) => String(file.name).toLocaleLowerCase().includes(query));
+    $('fileCount').textContent = String(state.files.length);
+    $('fileList').replaceChildren();
+    const fragment = document.createDocumentFragment();
+    for (const file of files) {
+      const row = document.createElement('div'); row.className = 'file-row';
+      const cell = document.createElement('div'); cell.className = 'file-name-cell';
+      const [kind, label] = fileKind(String(file.name));
+      const icon = document.createElement('span'); icon.className = `file-icon ${kind}`; icon.textContent = label; icon.setAttribute('aria-hidden', 'true');
+      const wrap = document.createElement('div'); wrap.className = 'file-name-wrap';
+      const name = document.createElement('span'); name.className = 'file-name'; name.textContent = file.name; name.title = file.name;
+      const meta = document.createElement('span'); meta.className = 'mobile-meta'; meta.textContent = `${sizeText(file.size)} · ${dateText(file.created_at)}`;
+      wrap.append(name, meta); cell.append(icon, wrap);
+      const size = document.createElement('span'); size.className = 'file-size'; size.textContent = sizeText(file.size);
+      const date = document.createElement('span'); date.className = 'file-date'; date.textContent = dateText(file.created_at);
+      const actions = document.createElement('div'); actions.className = 'file-actions';
+      const download = document.createElement('a'); download.className = 'file-action'; download.textContent = '下载'; download.href = '#';
+      download.addEventListener('click', async (event) => {
+        event.preventDefault();
+        try {
+          const ticket = await api(`/api/files/${encodeURIComponent(file.id)}/ticket`, { method: 'POST', headers: { 'X-CSRF-Token': state.csrf } });
+          const link = document.createElement('a'); link.href = apiURL(ticket.path); link.rel = 'noreferrer'; link.download = String(file.name); document.body.append(link); link.click(); link.remove();
+        } catch (error) { toast(error.message, true); }
+      }); download.setAttribute('download', String(file.name)); download.setAttribute('aria-label', `下载 ${file.name}`);
+      const remove = document.createElement('button'); remove.className = 'file-action delete'; remove.textContent = '删除'; remove.type = 'button'; remove.setAttribute('aria-label', `删除 ${file.name}`);
+      remove.addEventListener('click', () => { state.pendingDelete = file; $('deleteDescription').textContent = `「${file.name}」`; $('deleteDialog').returnValue = 'cancel'; $('deleteDialog').showModal(); });
+      actions.append(download, remove); row.append(cell, size, date, actions); fragment.append(row);
+    }
+    $('fileList').append(fragment);
+    $('emptyState').hidden = state.loading || files.length > 0 || !$('listError').hidden;
+    $('emptyTitle').textContent = query ? '暂时没有找到这份文件' : '小岛已就绪，等你放下第一份珍藏';
+    $('emptyDescription').textContent = query ? '换个关键词试试，也许它就在不远处。' : '点击上方「上传文件」，开启你的云端收纳。';
+  }
+  async function loadFiles() {
+    if (!state.user) return;
+    const version = ++state.listVersion;
+    state.loading = true;
+    $('listError').hidden = true;
+    $('loadingState').hidden = false;
+    $('emptyState').hidden = true;
+    $('refreshButton').disabled = true;
+    try {
+      const data = await api('/api/files');
+      if (version !== state.listVersion || !state.user) return;
+      state.files = Array.isArray(data.files) ? data.files : [];
+      updateStorage(data.used, data.quota);
+    } catch (error) {
+      if (version !== state.listVersion || !state.user) return;
+      $('listErrorText').textContent = error.message;
+      $('listError').hidden = false;
+      state.files = [];
+    } finally {
+      if (version === state.listVersion) {
+        state.loading = false;
+        $('loadingState').hidden = true;
+        $('refreshButton').disabled = false;
+        renderFiles();
+      }
+    }
+  }
+  $('refreshButton').addEventListener('click', loadFiles);
+  $('retryButton').addEventListener('click', loadFiles);
+  $('searchInput').addEventListener('input', renderFiles);
+  $('deleteDialog').addEventListener('close', async () => {
+    const file = state.pendingDelete;
+    state.pendingDelete = null;
+    if ($('deleteDialog').returnValue !== 'confirm' || !file || !state.user) return;
+    try {
+      await api(`/api/files/${encodeURIComponent(file.id)}`, { method: 'DELETE', headers: { 'X-CSRF-Token': state.csrf } });
+      toast('文件已删除。');
+      await loadFiles();
+    } catch (error) { toast(error.message, true); }
+  });
+  $('chooseFiles').addEventListener('click', () => $('fileInput').click());
+  $('fileInput').addEventListener('change', () => { enqueueFiles($('fileInput').files); $('fileInput').value = ''; });
+  let dragDepth = 0;
+  for (const name of ['dragenter', 'dragover', 'dragleave', 'drop']) {
+    document.addEventListener(name, (event) => { event.preventDefault(); });
+  }
+  $('dropZone').addEventListener('dragenter', () => { dragDepth++; $('dropZone').classList.add('drag-over'); });
+  $('dropZone').addEventListener('dragleave', () => { dragDepth--; if (dragDepth <= 0) { dragDepth = 0; $('dropZone').classList.remove('drag-over'); } });
+  $('dropZone').addEventListener('drop', (event) => { dragDepth = 0; $('dropZone').classList.remove('drag-over'); enqueueFiles(event.dataTransfer.files); });
+  function uploadFile(file) {
+    return new Promise((resolve, reject) => {
+      const xhr = new XMLHttpRequest();
+      xhr.open('POST', apiURL('/api/files'));
+      xhr.setRequestHeader('Authorization', 'Bearer ' + accessToken);
+      xhr.withCredentials = false;
+      xhr.timeout = 30 * 60 * 1000;
+      xhr.setRequestHeader('Content-Type', 'application/octet-stream');
+      xhr.setRequestHeader('X-File-Name', encodeURIComponent(file.name));
+      xhr.setRequestHeader('X-CSRF-Token', state.csrf);
+      xhr.upload.addEventListener('progress', (event) => {
+        if (!event.lengthComputable) return;
+        const progress = Math.min(100, Math.round(event.loaded / event.total * 100));
+        $('uploadPercent').textContent = `${progress}%`;
+        $('uploadBar').style.width = `${progress}%`;
+        $('uploadDetail').textContent = progress === 100 ? '文件已发送，正在等待服务器保存…' : `${sizeText(event.loaded)} / ${sizeText(event.total)} · 队列中还有 ${state.queue.length} 个文件`;
+      });
+      xhr.addEventListener('load', () => {
+        let data = {}; try { data = JSON.parse(xhr.responseText); } catch { /* Error fallback below. */ }
+        if (xhr.status === 201) { resolve(data); return; }
+        if (xhr.status === 401) setSession(null);
+        const error = new Error(data.error || (xhr.status === 401 ? '登录已过期，请重新登录。' : `上传失败（${xhr.status}），请重试。`));
+        error.status = xhr.status;
+        reject(error);
+      });
+      xhr.addEventListener('error', () => reject(new Error('上传遇到网络错误，请检查网络后重试。')));
+      xhr.addEventListener('timeout', () => reject(new Error('上传超时，请刷新列表确认文件是否已保存。')));
+      xhr.addEventListener('abort', () => reject(new Error('上传已中止。')));
+      xhr.send(file);
+    });
+  }
+  async function enqueueFiles(files) {
+    if (!state.user || !files?.length) return;
+    state.queue.push(...Array.from(files));
+    if (state.uploading) { toast(`已加入上传队列，等待上传 ${state.queue.length} 个文件。`); return; }
+    state.uploading = true;
+    $('logoutButton').disabled = true;
+    $('uploadPanel').hidden = false;
+    let success = 0, failed = 0;
+    while (state.queue.length && state.user) {
+      const file = state.queue.shift();
+      $('uploadTitle').textContent = '正在上传';
+      $('uploadName').textContent = file.name;
+      $('uploadPercent').textContent = '0%';
+      $('uploadBar').style.width = '0%';
+      $('uploadDetail').textContent = `${sizeText(file.size)} · 队列中还有 ${state.queue.length} 个文件`;
+      if (file.size > Math.max(0, state.user.quota - state.user.used)) {
+        failed++;
+        toast(`「${file.name}」超出剩余容量，请清理空间后重试。`, true);
+        continue;
+      }
+      try { await uploadFile(file); success++; await loadFiles(); }
+      catch (error) { failed++; toast(`${file.name}：${error.message}`, true); }
+    }
+    state.uploading = false;
+    $('logoutButton').disabled = false;
+    if (!state.user) return;
+    $('uploadTitle').textContent = failed ? '上传任务结束' : '已安心抵达云屿';
+    $('uploadName').textContent = `${success} 个文件上传成功${failed ? `，${failed} 个文件未完成` : ''}`;
+    $('uploadPercent').textContent = failed ? '已结束' : '100%';
+    $('uploadBar').style.width = failed && !success ? '0%' : '100%';
+    $('uploadDetail').textContent = failed ? '未完成的文件可重新选择上传。' : '所有文件已保存，随时可以下载。';
+    if (success) toast(`${success} 个文件上传成功。`);
+    await loadFiles();
+  }
+  window.addEventListener('beforeunload', (event) => { if (state.uploading) { event.preventDefault(); event.returnValue = ''; } });
+  async function init() {
+    try { const data = await api('/api/me'); setSession(data); await loadFiles(); }
+    catch (error) { setSession(null); if (error.status !== 401) toast(error.message, true); }
+  }
+  setSession(null);
+  $('connectionStatus').textContent = apiBase ? '后端：' + apiBase + '。请登录；刷新页面后需要重新登录。' : '尚未连接后端，配置后可注册、上传和下载。';
+})();
+
+</script>
+</body>
+</html>
